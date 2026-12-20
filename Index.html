@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartStart Tech</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <main class="box">
+    <header>
+      <img src="photo.jpg" alt="SmartStart Tech logo" class="profile-pic">
+      <h1>SmartStart Tech</h1>
+      <p class="tagline">Fast, reliable mobile software & unlocking solutions.</p>
+    </header>
+
+    <nav class="menu">
+      <button class="tab-btn active" data-target="about">About & Vision</button>
+      <button class="tab-btn" data-target="services">What We Do</button>
+      <button class="tab-btn" data-target="contact">Contacts</button>
+    </nav>
+
+    <section id="about" class="panel active">
+      <h2>About SmartStart Tech</h2>
+      <p>SmartStart Tech provides professional cellphone software solutions, unlocking tools, and device servicing for technicians and everyday users.</p>
+      <p><strong>Our Vision:</strong> To be the most trusted name in mobile software recovery, unlocking tools, and fast turnaround tech support.</p>
+      <p><strong>Our Mission:</strong> To deliver safe, reliable, and up-to-date FRP resets, KG removal, and device unlocking services with honesty and care.</p>
+      <button class="next-btn" data-next="services">See What We Do →</button>
+    </section>
+
+    <section id="services" class="panel">
+      <h2>What We Do</h2>
+      <ul>
+        <li><strong>Cellphone Unlocking Tools:</strong> Professional software tools and licenses for network and device unlocking.</li>
+        <li><strong>KG Removal:</strong> Fast, dependable Knox Guard (KG) bypass and removal solutions.</li>
+        <li><strong>FRP Resets:</strong> Safe Factory Reset Protection (Google account) resets across major Android brands.</li>
+        <li><strong>Software Flashing & Repair:</strong> Firmware updates, bootloop fixes, and system restoration.</li>
+        <li><strong>Technician Support:</strong> Guidance and tool setup for mobile repair shops and beginners.</li>
+      </ul>
+      <button class="next-btn" data-next="contact">Go to Contacts →</button>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contacts</h2>
+      <p>Need a device unlocked, an FRP reset, or unlocking tools? Send us a quick message below:</p>
+
+      <form id="messageForm" class="msg-form">
+        <input type="text" id="custName" placeholder="Your Name" required>
+        <input type="text" id="custDevice" placeholder="Phone Model (e.g. Samsung A14)" required>
+        <textarea id="custIssue" rows="3" placeholder="How can we help? (e.g. FRP reset, KG removal, unlocking)" required></textarea>
+        <button type="submit" class="send-btn">Send Message via WhatsApp</button>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Phone / WhatsApp:</strong> +27 790 852 640</p>
+        <p><strong>Email:</strong> ephraimmashaba18@gmail.com</p>
+        <p><strong>Location:</strong> South Africa</p>
+        <p><strong>Hours:</strong> Mon – Sat, 08:00 – 18:00</p>
+      </div>
+
+      <a class="facebook-btn" href="https://www.facebook.com/profile.php?id=61555982796225" target="_blank">Visit Facebook Profile</a>
+      <button class="next-btn secondary" data-next="about">← Back to About</button>
+    </section>
+
+    <footer class="footer">
+      <p>© 2026 SmartStart Tech. All rights reserved.</p>
+    </footer>
+  </main>
+
+  <script src="Script.js"></script>
+</body>
+</html>
